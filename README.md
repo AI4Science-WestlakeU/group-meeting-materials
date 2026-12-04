@@ -27,3 +27,6 @@
 **Group meeting 7:** Gaussian Splatting: From 3D reconstruction to physical simulation
 - [PPT](https://github.com/AI4Science-WestlakeU/group-meeting-materials/blob/main/7_Gaussian%20Splatting-%20From%203D%20reconstruction%20to%20physical%20simulation.pdf)
 - [Video](https://www.bilibili.com/video/BV1L5sz6YEAB/?spm_id_from=333.1387.homepage.video_card.click)
+
+**Study group 1:** An introduction to Optimal Transport- Foundations, Advances, and Applications
+- [PPT](https://github.com/AI4Science-WestlakeU/group-meeting-materials/blob/main/Study%20group-1_An%20introduction%20to%20Optimal%20Transport-%20Foundations%2C%20Advances%2C%20and%20Applications.pdf)
